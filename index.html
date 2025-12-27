@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Владислав Автопродажников — Машинный диллер</title>
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+        .jquery-section {
+            background: #2d2d2d;
+            padding: 60px 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+        
+        .jquery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .jquery-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+        
+        .jquery-btn {
+            background: linear-gradient(135deg, #667eea 0%, #667eea 100%);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+        
+        .counter-display {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #667eea;
+            font-weight: bold;
+            margin: 30px 0;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+        
+        .hidden-content {
+            display: none;
+            padding: 20px;
+            background: rgba(102, 126, 234, 0.1);
+            border-radius: 10px;
+            margin-top: 20px;
+            color: white;
+        }
+        
+        .contact-form-jquery {
+            max-width: 500px;
+            margin: 30px auto;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+        
+        .form-input-jquery {
+            width: 100%;
+            padding: 12px 15px;
+            margin: 10px 0;
+            border: 2px solid #404040;
+            border-radius: 6px;
+            background: #1a1a1a;
+            color: white;
+            font-size: 1rem;
+        }
+        
+        .success-msg {
+            display: none;
+            padding: 15px;
+            background: rgba(40, 167, 69, 0.2);
+            border: 1px solid #28a745;
+            border-radius: 6px;
+            margin-top: 15px;
+            color: #fff;
+            text-align: center;
+        }
+        
+        .pulse {
+            animation: pulse 1.5s infinite;
+        }
+        
+      
+    </style>
+</head>
+<body>
+
+    <!-- Герой секция -->
+    <section class="hero">
+        <div class="container">
+            <h1>Привет! Я Владислав Автопродажников<br>машинный диллер</h1>
+            <h2>Превращаю мечты о железяке в реальность</h2>
+            <img src="./image.jpg" alt="Влад Автопродаж" class="profile-img">
+            <div class="hero-buttons">
+                <a href="#achievements" class="btn">Мои достижения</a>
+                <a href="#skills" class="btn">Мои технологии</a>
+                <a href="#jquery-section" class="btn pulse">jQuery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Достижения -->
+    <section class="achievements" id="achievements">
+        <div class="achievements-container">
+            <h2 class="section-title">Мои достижения</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">🚗</div>
+                    <div class="achievement-content">
+                        <h3 class="achievement-title">500+ проданных автомобилей</h3>
+                        <p class="achievement-description">Более 500 довольных клиентов стали обладателями качественных автомобилей благодаря моей работе.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">⭐</div>
+                    <div class="achievement-content">
+                        <h3 class="achievement-title">98% довольных клиентов</h3>
+                        <p class="achievement-description">Почти все мои клиенты остаются довольны сотрудничеством и рекомендуют меня своим друзьям.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">🏆</div>
+                    <div class="achievement-content">
+                        <h3 class="achievement-title">5 лет успешной работы</h3>
+                        <p class="achievement-description">Более 5 лет профессиональной деятельности в автомобильном бизнесе.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">💼</div>
+                    <div class="achievement-content">
+                        <h3 class="achievement-title">50+ брендов в портфолио</h3>
+                        <p class="achievement-description">Работаю с широким спектром автомобильных марок - от бюджетных до премиальных сегментов.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">⚡</div>
+                    <div class="achievement-content">
+                        <h3 class="achievement-title">Среднее время сделки - 2 дня</h3>
+                        <p class="achievement-description">Оптимизированный процесс подбора и оформления позволяет совершать сделки в кратчайшие сроки.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">🛡️</div>
+                    <div class="achievement-content">
+                        <h3 class="achievement-title">100% юридическая чистота</h3>
+                        <p class="achievement-description">Гарантия полной юридической чистоты всех сделок. Проверка истории и документальное сопровождение.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Технологии -->
+    <section class="skills" id="skills">
+        <div class="skills-container">
+            <h2 class="section-title" style="color: #000;">Технологии, которыми я владею</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">🚗</div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Автодиагностика</h3>
+                        <p class="skill-description">Профессиональная диагностика электронных систем автомобилей с использованием современного оборудования.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">⚙️</div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">ДВС и трансмиссия</h3>
+                        <p class="skill-description">Ремонт и обслуживание двигателей, коробок передач, дифференциалов любых марок автомобилей.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🎯</div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Развал-схождение 3D</h3>
+                        <p class="skill-description">Точная компьютерная регулировка углов установки колес на современном 3D-оборудовании.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🔍</div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Визуальная экспертиза</h3>
+                        <p class="skill-description">Определение скрытых дефектов, оценка состояния ЛКП и кузова, проверка на участие в ДТП.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">📋</div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Юридическое сопровождение</h3>
+                        <p class="skill-description">Полная проверка юридической чистоты, работа с ГИБДД, оформление договоров купли-продажи.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">💼</div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Переговоры и продажи</h3>
+                        <p class="skill-description">Проведение переговоров с клиентами и продавцами, заключение выгодных сделок для покупателей.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">📊</div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Рыночная аналитика</h3>
+                        <p class="skill-description">Анализ автомобильного рынка, определение реальной стоимости автомобилей, поиск лучших предложений.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🔧</div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Предпродажная подготовка</h3>
+                        <p class="skill-description">Комплекс работ по подготовке автомобиля к продаже: от химчистки до косметического ремонта.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ТОЛЬКО jQuery секция -->
+    <section class="jquery-section" id="jquery-section">
+        <div class="jquery-container">
+            <h2 class="section-title">jQuery</h2>
+            
+            <!-- Счётчик -->
+            <div class="counter-display">
+                Авто продано: <span id="car-counter">0</span>
+            </div>
+            
+            <!-- Кнопки управления (БЕЗ анимации карточек) -->
+            <div class="jquery-buttons">
+                <button class="jquery-btn" id="start-counter">Запустить счётчик</button>
+                <button class="jquery-btn" id="toggle-contacts">Контакты</button>
+                <button class="jquery-btn" id="change-theme">Сменить тему</button>
+            </div>
+            
+            <!-- Скрытый контент -->
+            <div class="hidden-content" id="contacts">
+                <h3>📞 Контакты</h3>
+                <p>Телефон: <strong>+7 (XXX) XXX-XX-XX</strong></p>
+                <p>Email: <strong>vlad@autoseller.ru</strong></p>
+                <p>Telegram: <strong>@vlad_auto</strong></p>
+                <p>Режим работы: Пн-Пт 10:00-19:00</p>
+            </div>
+            
+            <!-- Форма -->
+            <div class="contact-form-jquery">
+                <h3 style="color: white; text-align: center; margin-bottom: 20px;">Быстрая заявка</h3>
+                <input type="text" class="form-input-jquery" id="client-name" placeholder="Ваше имя">
+                <input type="tel" class="form-input-jquery" id="client-phone" placeholder="Ваш телефон">
+                <button class="jquery-btn" id="send-request" style="width: 100%; margin-top: 15px;">Отправить заявку</button>
+                <div class="success-msg" id="success-message">Заявка отправлена! Я свяжусь с вами в течение 30 минут.</div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        $(document).ready(function() {
+            
+            // 1. Плавный скролл по ссылкам
+            $('a[href^="#"]').click(function(e) {
+                e.preventDefault();
+                const target = $(this).attr('href');
+                if (target !== '#') {
+                    $('html, body').animate({
+                        scrollTop: $(target).offset().top - 80
+                    }, 600);
+                }
+            });
+            
+            // 2. Анимация карточек при скролле (оставил, но только на скролл)
+            $(window).scroll(function() {
+                $('.achievement-card, .skill-card').each(function() {
+                    const cardTop = $(this).offset().top;
+                    const windowBottom = $(window).scrollTop() + $(window).height();
+                    
+                    if (cardTop < windowBottom - 100) {
+                        $(this).animate({
+                            opacity: 1,
+                            marginTop: 0
+                        }, 400);
+                    }
+                });
+            });
+            
+            // Изначально скрываем карточки
+            $('.achievement-card, .skill-card').css({
+                opacity: 0,
+                marginTop: '20px'
+            });
+            
+            // 3. Кнопка "Запустить счётчик"
+            $('#start-counter').click(function() {
+                $('#car-counter').text('0');
+                $({ count: 0 }).animate({ count: 587 }, {
+                    duration: 2500,
+                    easing: 'swing',
+                    step: function() {
+                        $('#car-counter').text(Math.floor(this.count));
+                    },
+                    complete: function() {
+                        $('#car-counter').css('color', '#ff6b6b');
+                    }
+                });
+                
+                // Меняем текст кнопки
+                $(this).text('Счётчик запущен!');
+                $(this).css('background', 'linear-gradient(135deg, #28a745 0%, #20c997 100%)');
+                
+                // Возвращаем через 3 секунды
+                setTimeout(() => {
+                    $(this).text('Запустить счётчик');
+                    $(this).css('background', 'linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%)');
+                }, 3000);
+            });
+            
+            // 4. Кнопка "Контакты"
+            $('#toggle-contacts').click(function() {
+                $('#contacts').slideToggle(400);
+                
+                // Меняем текст кнопки
+                if ($(this).text() === 'Контакты') {
+                    $(this).text('Скрыть контакты');
+                } else {
+                    $(this).text('Контакты');
+                }
+            });
+            
+            // 5. Кнопка "Сменить тему"
+            $('#change-theme').click(function() {
+                $('body').toggleClass('dark-theme');
+                
+                if ($('body').hasClass('dark-theme')) {
+                    $(this).text('Светлая тема');
+                    $('.achievements, .jquery-section').css('background', '#0a0a0a');
+                } else {
+                    $(this).text('Тёмная тема');
+                    $('.achievements').css('background', '#1a1a1a');
+                    $('.jquery-section').css('background', '#2d2d2d');
+                }
+            });
+            
+            // 6. Отправка формы
+            $('#send-request').click(function() {
+                const name = $('#client-name').val().trim();
+                const phone = $('#client-phone').val().trim();
+                
+                if (name && phone) {
+                    $('#success-message').fadeIn(400);
+                    
+                    // Очищаем форму
+                    $('#client-name, #client-phone').val('');
+                    
+                    // Анимация кнопки
+                    $(this).text('✓ Отправлено!');
+                    $(this).css('background', 'linear-gradient(135deg, #28a745 0%, #20c997 100%)');
+                    
+                    setTimeout(() => {
+                        $(this).text('Отправить заявку');
+                        $(this).css('background', 'linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%)');
+                        $('#success-message').fadeOut(400);
+                    }, 3000);
+                } else {
+                    alert('Заполните все поля!');
+                }
+            });
+            
+            // 7. Ховер эффекты для карточек
+            $('.achievement-card, .skill-card').hover(
+                function() {
+                    $(this).stop().animate({
+                        boxShadow: '0 10px 25px rgba(102, 126, 234, 0.3)'
+                    }, 200);
+                },
+                function() {
+                    $(this).stop().animate({
+                        boxShadow: 'none'
+                    }, 200);
+                }
+            );
+            
+            // 8. Анимация при загрузке
+            setTimeout(function() {
+                $('.hero h1').hide().fadeIn(800);
+                $('.hero h2').hide().delay(200).fadeIn(800);
+                $('.profile-img').hide().delay(400).fadeIn(800);
+            }, 300);
+            
+            // 9. Клик по иконкам карточек
+            $('.achievement-icon, .skill-icon').click(function() {
+                $(this).css('transform', 'rotate(0deg)').animate({
+                    transform: 'rotate(360deg)'
+                }, {
+                    duration: 500,
+                    step: function(now) {
+                        $(this).css('transform', 'rotate(' + now + 'deg)');
+                    }
+                });
+            });
+            
+        });
+    </script>
+
+</body>
+</html>
